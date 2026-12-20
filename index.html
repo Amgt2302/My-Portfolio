@@ -1,70 +1,137 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Anthony MIGNOT</title>
-    <link rel="icon" href="/asset/img/Web-icon.png">
-    <link rel="stylesheet" href="/asset/styles.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anthony Mignot, étudiant en développement et sécurité informatique.">
+  <title>Anthony MIGNOT</title>
+  <link rel="icon" href="asset/icon/Web-icon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="asset/styles.css">
+  <script src="asset/main.js"></script>
 </head>
 <body>
-    <header>
-        <div class="container">
-            <h1>Anthony MIGNOT</h1>
-            <nav>
-                <a href="#about">À propos</a>
-                <a href="#projects">Projets</a>
-            </nav>
-            <a href="#" id="theme-toggle"><img src="/asset/icon/btn-icon.png" alt="Mode sombre" width="24"  height="24" /></a>
-        </div>
-    </header>
+  <div id="scroll-progress" aria-hidden="true"></div>
 
+  <header>
+    <div class="container">
+      <h1><img src="asset/icon/Web-icon.png" alt="" width="40" height="40"> Anthony MIGNOT</h1>
+      <nav aria-label="Navigation principale">
+        <a href="#about">À propos</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#projects">Projets</a>
+      </nav>
+      <button type="button" id="theme-toggle" class="round" aria-label="Changer de thème">
+        <img src="asset/icon/btn-icon.png" alt="" width="20" height="20">
+      </button>
+    </div>
+  </header>
+
+  <main>
     <section class="hero">
-        <h2>Développement & Sécurité</h2>
+      <h2>Développement & Sécurité</h2>
+      <p>Alternant en cybersécurité industrielle chez ABB · Licence Cyber à Ynov Lyon</p>
     </section>
 
     <section id="about">
+      <div class="container">
         <h3>À propos</h3>
-        <p>
-            <strong>Hey !</strong><br>
-            Je m'appelle Anthony, j'ai 20 ans, je suis Etudiant passionné par le développement et la sécurité
-            informatique,
-            J'adore apprendre de nouvelles choses sur la technologie, je crée régulièrement
-            de petits projets, souvent des mini-jeux pour expérimenter.
-        </p>
-        <p>
-            Aujourd'hui, je code principalement en JavaScript, HTML/CSS, Python et C++.<br>
-            J'explore tous les domaines de l'informatique, de la conception, à la programation en passant par le reseau,
-            et l'electronique.
-        </p>
-        <p>What I live by : <em>Stay curious, keep learning and never give up :)</em></p>
+        <div class="card">
+          <p><strong>Hey !</strong><br>
+            Je m'appelle Anthony, j'ai 20 ans, je suis étudiant passionné par le développement et la sécurité
+            informatique. J'adore apprendre de nouvelles choses sur la technologie, je crée régulièrement de petits
+            projets, souvent des mini-jeux pour expérimenter.</p>
+          <p>Aujourd'hui, je code principalement en JavaScript, HTML/CSS, Python et C++.<br>
+            J'explore tous les domaines de l'informatique, de la conception à la programmation en passant par le réseau
+            et l'électronique.</p>
+          <p lang="en">What I live by: <em>Stay curious, keep learning and never give up :)</em></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="parcours">
+      <div class="container">
+        <h3>Parcours</h3>
+        <div class="parcours">
+          <h4 class="sub-title">Expérience</h4>
+          <div class="diploma">
+            <img src="asset/icon/abb_icon.png" alt="" width="56" height="56">
+            <div>
+              <h5>ABB</h5>
+              <p>Alternant en cybersécurité industrielle</p>              <p class="dates"><time datetime="2024-09">2024</time> – aujourd'hui</p>
+            </div>
+          </div>
+
+          <h4 class="sub-title">Formation</h4>
+          <div class="diploma">
+            <img src="asset/icon/ynovlyon_icon.jpg" alt="" width="56" height="56">
+            <div>
+              <h5>Ynov Lyon</h5>
+              <p>Licence cybersécurité · En cours</p>
+              <p class="dates"><time datetime="2026-09">2026</time> – aujourd'hui</p>
+            </div>
+          </div>
+
+          <details>
+            <summary class="btn"></summary>
+            <!-- Frise, du plus récent au plus ancien. -->
+            <ol class="timeline">
+              <li class="diploma">
+                <img src="asset/icon/afpma-icon.jpg" alt="" width="56" height="56">
+                <div>
+                  <h5>AFPMA</h5>
+                  <p>BTS CIEL · Obtenu</p>
+                  <p class="dates">2024 – 2026</p>
+                </div>
+              </li>
+              <li class="diploma">
+                <img src="asset/icon/universite_lyon_1_icon.jpg" alt="" width="56" height="56">
+                <div>
+                  <h5>Université Claude Bernard Lyon 1</h5>
+                  <p>BUT Informatique · 1 année</p>
+                  <p class="dates">2023 – 2024</p>
+                </div>
+              </li>
+              <li class="diploma">
+                <i class="fas fa-school logo" aria-hidden="true"></i>
+                <div>
+                  <h5>Lycée de la Plaine de l'Ain</h5>
+                  <p>BAC STI2D, spécialité SIN · Obtenu</p>
+                  <p class="dates">2020 – 2023</p>
+                </div>
+              </li>
+            </ol>
+            <p class="cv-action">
+              <a href="asset/cv.pdf" class="btn btn-small" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> Voir mon CV</a>
+            </p>
+          </details>
+        </div>
+      </div>
     </section>
 
     <section id="projects">
+      <div class="container">
         <h3>Mes Projets & Réalisations</h3>
-        <p>Voici un aperçu des projets que j'ai réalisés ainsi que ceux sur lesquels je travaille actuellement. </p>
-        <a href="https://amgt2302.github.io/" target="_blank">Mes Projets & Réalisations</a>
+        <p>Voici un aperçu des projets que j'ai réalisés ainsi que ceux sur lesquels je travaille actuellement.</p>
+        <a href="https://amgt2302.github.io/" class="btn" target="_blank" rel="noopener">Mes Projets & Réalisations</a>
+      </div>
     </section>
+  </main>
 
-    <footer>
-        <div class="footer-container">
-            <p>&copy; <span id="Auto-Year"></span> - Tous droits réservés</p>
-            <div class="social-icons">
-                <a href="https://github.com/Amgt2302" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://discord.com/users/547150665097674772" aria-label="Discord" target="_blank"><i class="fab fa-discord"></i></a>
-                <a href="https://linkedin.com/in/anthony-mignot" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="mailto:anthomignot.pro@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-            </div>
-        </div>
-    </footer>
+  <footer>
+    <p>&copy; <span id="Auto-Year"></span> - Tous droits réservés</p>
+    <ul class="social-icons">
+      <li><a href="https://github.com/Amgt2302" class="round github" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
+      <li><a href="https://discord.com/users/547150665097674772" class="round discord" target="_blank" rel="noopener" aria-label="Discord"><i class="fab fa-discord" aria-hidden="true"></i></a></li>
+      <li><a href="https://linkedin.com/in/anthony-mignot" class="round linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a></li>
+      <li><a href="mailto:anthomignot.pro@gmail.com" class="round mail" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a></li>
+    </ul>
+  </footer>
 
+  <button type="button" id="back-to-top" class="round" aria-label="Retour en haut">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="asset/script.js"></script>
 </body>
-<script>
-    document.getElementById('theme-toggle').addEventListener('click', () => {
-        document.body.classList.toggle('dark');
-    });
-</script>
-<script src="/asset/script.js"></script>
-
 </html>

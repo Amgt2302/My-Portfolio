@@ -1,39 +1,34 @@
-//Auto Copyright Display
-const Months = ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"];
-const CurrentDate = new Date();
-const CurrentMonth = Months[CurrentDate.getMonth()];
-const CurrentYear = CurrentDate.getFullYear();
-document.getElementById("Auto-Year").textContent = " Anthony MIGNOT " + "- " + CurrentMonth + " " + CurrentYear;
+{
+  // Copyright automatique
+  const months = ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"];
+  const now = new Date();
+  document.getElementById("Auto-Year").textContent = `Anthony MIGNOT - ${months[now.getMonth()]} ${now.getFullYear()}`;
 
-//Hidden Console Message
-const Img = `
+  // Message caché dans la console
+  console.log(`
      ))
     (((
-  +-----+
-  |Coffe|╗  
-  |  ϕ  |╝
-  "-----"
+  +------+
+  |Coffee|╗
+  |   ϕ  |╝
+  "------"
 
-  You need breack time ??
-`;
+  You need break time ??
+`);
+  console.log(
+    "%cHey! Try this: ↑ ↓ ← → B A ↵",
+    "background: #2563eb;"
+  );
 
-console.log(Img);
-console.log("\x1b[30;44;1mHey! Try this: ↑ ↓ ← → B A ↵ ");
+  // Easter egg
+  const secret = ["arrowup", "arrowdown", "arrowleft", "arrowright", "b", "a", "enter"];
+  let step = 0;
 
-//Easter Egg Input Detection
-const listkey = ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'b', 'a', 'Enter'];
-let index = 0;
-
-function Secret(event) {
-    if (event.key == listkey[index]) {
-        index += 1;
-        if (index === listkey.length) {
-            alert("Easter Egg unlock !");
-            window.location.href = 'https://amgt2302.github.io/Web-Space/Hidden.html';
-            index = 0;
-        }
-    } else {
-        index = 0;
-    }
+  document.addEventListener("keydown", (event) => {
+    step = event.key.toLowerCase() === secret[step] ? step + 1 : 0;
+    if (step < secret.length) return;
+    step = 0;
+    alert("Easter Egg unlocked !");
+    window.location.href = "https://amgt2302.github.io/Web-Space/Hidden.html";
+  });
 }
-document.addEventListener('keydown', Secret);

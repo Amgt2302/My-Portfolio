@@ -1,4 +1,2 @@
-RewriteEngine On
-
-# Désactiver l'indexation de tous les répertoires
+# Pas de listing des répertoires
 Options -Indexes
